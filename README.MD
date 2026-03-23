@@ -20,8 +20,7 @@ Built using modern LLM + orchestration tools, this system mimics how real engine
 
 ## Architecture
 
-```mermaid
-graph TD
+``` graph TD
     A[GitHub PR URL] --> B[GitHub Fetch Node]
     B --> C[Reviewer Agent]
     C --> D[Coder Agent]
@@ -34,7 +33,6 @@ graph TD
     G -->|Reject| D
     F -->|Approve| H[End]
 ```
-
 ---
 
 ## Agents
